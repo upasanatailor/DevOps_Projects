@@ -1,5 +1,6 @@
-<div>
-<img src="https://github.com/upasanatailor/DevOps_Projects/blob/main/Images/logo2.png" alt="DevOps Projects Logo" width="100%"/>
+<p align = "center">
+<img src="https://github.com/upasanatailor/DevOps_Projects/blob/main/Images/logo2.png" alt="Upasana tailor github banner" width="100%"/>
+<p/>
 
  <h1>DevOps Projects</h1>
 
